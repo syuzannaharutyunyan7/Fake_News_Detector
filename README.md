@@ -92,7 +92,5 @@ Fake_News_Detector/
 └── README.md
 ```
 
----
-```
 
 
