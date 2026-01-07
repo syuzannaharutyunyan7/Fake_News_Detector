@@ -50,8 +50,8 @@ Enter a news article (or type 'exit'):
 
 Type a news article and press Enter. You will see:
 
-* 🟢 This news looks REAL
-* 🔴 This news looks FAKE
+* This news looks REAL
+* This news looks FAKE
 
 Type `exit` to quit.
 
@@ -61,7 +61,7 @@ Type `exit` to quit.
 
 ```
 Enter a news article (or type 'exit'): The government announced a new education plan.
-🟢 This news looks REAL
+This news looks REAL
 ```
 
 ---
