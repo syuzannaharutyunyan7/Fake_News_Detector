@@ -1,6 +1,3 @@
----
-
-````markdown
 # Fake_News_Detector
 
 This project is a **Fake News Detector** built with **Python**.  
@@ -92,21 +89,10 @@ Fake_News_Detector/
 │   └── True.csv
 │
 ├── fake_news_detection.py
-├── requirements.txt
 └── README.md
 ```
 
 ---
-
-## Learnings
-
-* How to clean and process text
-* How to convert text to numbers (TF-IDF)
-* How to train and evaluate a machine learning model
-* How to make an interactive news classifier
-
 ```
-
----
 
 
